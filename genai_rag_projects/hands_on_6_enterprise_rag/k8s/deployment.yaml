@@ -1,0 +1,105 @@
+# ============================================================
+# Enterprise RAG — Kubernetes Deployment
+# ============================================================
+# Apply with: kubectl apply -f k8s/deployment.yaml
+# ============================================================
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: enterprise-rag
+  labels:
+    app: enterprise-rag
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: enterprise-rag
+  template:
+    metadata:
+      labels:
+        app: enterprise-rag
+    spec:
+      containers:
+        - name: enterprise-rag
+          image: enterprise-rag:latest
+          ports:
+            - containerPort: 7865
+              name: ui
+            - containerPort: 8000
+              name: api
+          env:
+            - name: CEREBRAS_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: rag-secrets
+                  key: cerebras-api-key
+            - name: LOG_LEVEL
+              value: "INFO"
+            - name: VECTOR_DB_TYPE
+              value: "faiss"
+          resources:
+            requests:
+              memory: "1Gi"
+              cpu: "500m"
+            limits:
+              memory: "4Gi"
+              cpu: "2000m"
+          livenessProbe:
+            httpGet:
+              path: /api/health
+              port: 8000
+            initialDelaySeconds: 30
+            periodSeconds: 30
+          readinessProbe:
+            httpGet:
+              path: /api/health
+              port: 8000
+            initialDelaySeconds: 10
+            periodSeconds: 10
+          volumeMounts:
+            - name: vector-db-storage
+              mountPath: /app/data
+      volumes:
+        - name: vector-db-storage
+          persistentVolumeClaim:
+            claimName: rag-vector-db-pvc
+
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: enterprise-rag-service
+spec:
+  selector:
+    app: enterprise-rag
+  type: LoadBalancer
+  ports:
+    - name: ui
+      port: 80
+      targetPort: 7865
+    - name: api
+      port: 8000
+      targetPort: 8000
+
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: rag-vector-db-pvc
+spec:
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 10Gi
+
+---
+apiVersion: v1
+kind: Secret
+metadata:
+  name: rag-secrets
+type: Opaque
+data:
+  # Base64 encoded: echo -n "your-api-key" | base64
+  cerebras-api-key: eW91ci1hcGkta2V5

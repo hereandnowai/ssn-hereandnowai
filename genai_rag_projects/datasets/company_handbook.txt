@@ -1,0 +1,78 @@
+TechVision Inc. — Company Handbook
+=====================================
+
+Welcome to TechVision Inc.!
+This handbook contains essential information about our company policies,
+culture, and procedures. Please read it carefully.
+
+Section 1: Company Overview
+TechVision Inc. is a technology company specializing in AI-powered
+enterprise solutions. Founded in 2020, we serve over 500 clients globally.
+Our headquarters is in San Francisco, with offices in London, Singapore,
+and Bangalore.
+
+Mission: To democratize AI and make intelligent systems accessible to
+every organization, regardless of size.
+
+Values:
+- Innovation First: We push the boundaries of what's possible.
+- Customer Obsession: Our clients' success is our success.
+- Transparency: We communicate openly and honestly.
+- Continuous Learning: We invest in growth and development.
+
+Section 2: Work Policies
+Working Hours: Flexible hours with a core window of 10 AM to 4 PM.
+Remote Work: Hybrid model — 3 days in office, 2 days remote.
+Time Off: 25 days paid leave, 10 public holidays, unlimited sick leave.
+Parental Leave: 16 weeks paid leave for all new parents.
+
+Section 3: Benefits
+- Health Insurance: Comprehensive medical, dental, and vision coverage.
+- 401(k): Company matches up to 6% of your salary.
+- Learning Budget: $3,000 annual stipend for courses and conferences.
+- Wellness: $500 monthly wellness allowance.
+- Stock Options: Equity grants for all full-time employees.
+- Meals: Free lunch on office days.
+
+Section 4: Engineering Practices
+Code Review: All code must be reviewed by at least one peer.
+Testing: Minimum 80% test coverage for all production code.
+Deployment: Continuous deployment with automated rollbacks.
+Documentation: All APIs and services must have updated documentation.
+On-Call: Rotating weekly on-call schedule with compensation.
+
+Section 5: Data Security
+- All laptops must have full-disk encryption enabled.
+- Use company VPN when working remotely.
+- Never share credentials via email or chat.
+- Report security incidents within 1 hour.
+- Customer data must never be stored on personal devices.
+- Two-factor authentication is mandatory for all company systems.
+
+Section 6: Communication Guidelines
+- Use Slack for day-to-day communication.
+- Use email for formal communications and external contacts.
+- Weekly team standups every Monday at 10 AM.
+- Monthly all-hands meeting on the first Friday of each month.
+- Document decisions in Confluence or Notion.
+
+Section 7: Career Growth
+Performance Reviews: Semi-annual reviews in June and December.
+Promotion Cycles: Annual promotion cycle in January.
+Mentorship Program: Every new employee is paired with a mentor.
+Internal Mobility: Employees can transfer teams after 12 months.
+Leadership Track: Management training program for senior engineers.
+
+Section 8: Office Guidelines
+- Maintain a clean and organized workspace.
+- Meeting rooms must be booked in advance.
+- Quiet hours: 2 PM to 4 PM — minimize noise and interruptions.
+- Visitor policy: All visitors must sign in at reception.
+- Pets: Dog-friendly office on Fridays.
+
+Section 9: Contact Information
+HR Department: hr@techvision.com
+IT Support: it-help@techvision.com
+Facilities: facilities@techvision.com
+Emergency: Call 911 (US) or local emergency services.
+Anonymous Reporting: ethics@techvision.com

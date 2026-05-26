@@ -1,0 +1,78 @@
+Artificial Intelligence Research Notes
+========================================
+
+1. Introduction to AI
+Artificial Intelligence (AI) is the simulation of human intelligence processes
+by computer systems. These processes include learning (the acquisition of
+information and rules for using the information), reasoning (using rules
+to reach approximate or definite conclusions), and self-correction.
+
+2. Types of AI
+- Narrow AI (Weak AI): Designed for a specific task (e.g., voice assistants).
+- General AI (Strong AI): Hypothetical AI with human-level understanding.
+- Superintelligent AI: AI that surpasses human intelligence (theoretical).
+
+3. Machine Learning
+Machine Learning is a subset of AI where systems learn from data without
+being explicitly programmed. Key approaches include:
+- Supervised Learning: Model learns from labeled examples.
+- Unsupervised Learning: Model discovers patterns in unlabeled data.
+- Reinforcement Learning: Model learns by trial and error with rewards.
+
+4. Deep Learning
+Deep Learning uses neural networks with many layers (deep networks) to
+learn complex patterns. Key architectures include:
+- Convolutional Neural Networks (CNNs): Primarily for image processing.
+- Recurrent Neural Networks (RNNs): For sequential data like text and time series.
+- Transformers: The architecture behind GPT, BERT, and other modern LLMs.
+
+5. Natural Language Processing (NLP)
+NLP enables computers to understand, interpret, and generate human language.
+Key tasks include:
+- Sentiment Analysis: Determining the emotional tone of text.
+- Named Entity Recognition: Identifying people, places, organizations.
+- Machine Translation: Translating text between languages.
+- Text Summarization: Creating concise summaries of longer documents.
+
+6. Large Language Models (LLMs)
+LLMs are trained on massive text corpora and can generate human-like text.
+They use the Transformer architecture with self-attention mechanisms.
+Examples include GPT-4, Claude, Gemini, and LLaMA.
+Key concepts:
+- Pre-training: Learning language patterns from large datasets.
+- Fine-tuning: Adapting a pre-trained model for specific tasks.
+- Prompt Engineering: Crafting effective inputs to guide model behavior.
+
+7. Retrieval-Augmented Generation (RAG)
+RAG combines retrieval of relevant documents with language generation.
+Instead of relying only on the model's training data, RAG systems:
+1. Retrieve relevant documents from a knowledge base
+2. Use those documents as context for generation
+3. Produce answers grounded in actual source material
+
+This reduces hallucination and keeps answers up to date.
+
+8. Embeddings and Vector Search
+Text embeddings convert words or sentences into numerical vectors.
+Similar texts produce similar vectors. Vector databases (like FAISS or
+Chroma) store these vectors and enable fast similarity search.
+
+Steps in vector search:
+1. Convert documents into embedding vectors
+2. Store vectors in a vector database
+3. Convert the user query into an embedding
+4. Find the most similar document vectors
+5. Return the matching documents as context
+
+9. Responsible AI
+AI systems must be developed responsibly, considering:
+- Bias and Fairness: Ensuring models don't discriminate.
+- Transparency: Making AI decisions explainable.
+- Privacy: Protecting personal data used in training.
+- Safety: Preventing harmful outputs.
+
+10. Future Directions
+- Multimodal AI: Models that process text, images, audio, and video.
+- AI Agents: Systems that can plan, reason, and take actions.
+- Federated Learning: Training models across distributed devices.
+- Neuromorphic Computing: Hardware inspired by the human brain.
